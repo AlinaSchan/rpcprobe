@@ -1469,3 +1469,24 @@ date_utc,endpoint,url,ok,error,latency_ms,lag,logs_range,archive,batch,fee_histo
 2026-12-01,tenderly,https://gateway.tenderly.co/public/mainnet,1,,127,0,10000,1,1,1024,1,0,1,tenderly 1.0,1
 2026-12-01,tenderly-gw,https://mainnet.gateway.tenderly.co,1,,116,0,100,1,1,1024,1,0,1,tenderly 1.0,1
 2026-12-01,zan,https://api.zan.top/eth-mainnet,1,,938,0,0,0,1,1024,1,0,1,reth 2.5.1,0
+2026-12-02,1rpc,https://1rpc.io/eth,0,http 403,,,0,0,0,0,0,0,0,,0
+2026-12-02,ankr,https://rpc.ankr.com/eth,0,Unauthorized: You must authenticate your request with an API key.,,,0,0,0,0,0,0,1,,0
+2026-12-02,blastapi,https://eth-mainnet.public.blastapi.io,1,,88,0,10,1,1,1024,0,0,1,reth 2.10.0,0
+2026-12-02,blockpi,https://ethereum.blockpi.network/v1/rpc/public,0,http 503,,,0,0,0,0,0,0,1,,0
+2026-12-02,blockrazor,https://eth.blockrazor.xyz,1,,128,0,10,0,1,1024,1,1,1,geth 1.17.5,1
+2026-12-02,cloudflare,https://cloudflare-eth.com,0,Cannot fulfill request,,,0,0,0,0,0,0,1,,0
+2026-12-02,drpc,https://eth.drpc.org,1,,51,,50,0,0,0,0,0,1,,1
+2026-12-02,flashbots,https://rpc.flashbots.net,1,,99,0,1000,0,1,1024,1,0,1,reth 2.6.0,1
+2026-12-02,gatewayfm,https://rpc.eth.gateway.fm,0,http 402,,,0,0,0,0,0,0,0,,0
+2026-12-02,llamarpc,https://eth.llamarpc.com,0,http 525,,,0,0,0,0,0,0,0,,0
+2026-12-02,meowrpc,https://eth.meowrpc.com,1,,313,0,0,0,1,0,0,0,1,,1
+2026-12-02,merkle,https://eth.merkle.io,0,http 429,,,0,0,0,0,0,0,1,,0
+2026-12-02,mevblocker,https://rpc.mevblocker.io,1,,195,0,10000,0,1,1024,1,0,1,mevblocker,0
+2026-12-02,nodies,https://eth-pokt.nodies.app,1,,133,0,50,1,1,1024,1,0,1,reth 2.7.0,0
+2026-12-02,nownodes,https://public-eth.nownodes.io,1,,226,0,10,0,1,1024,1,1,1,geth 1.17.10,1
+2026-12-02,omniatech,https://endpoints.omniatech.io/v1/eth/mainnet/public,0,http 521,,,0,0,0,0,0,0,0,,0
+2026-12-02,onfinality,https://eth.api.onfinality.io/public,0,http 429,,,0,0,0,0,0,0,1,,0
+2026-12-02,publicnode,https://ethereum-rpc.publicnode.com,1,,79,0,1000,0,1,1024,1,1,1,reth 2.11.0,1
+2026-12-02,tenderly,https://gateway.tenderly.co/public/mainnet,1,,182,0,10000,1,1,1024,1,0,1,tenderly 1.0,1
+2026-12-02,tenderly-gw,https://mainnet.gateway.tenderly.co,1,,148,0,10000,1,1,1024,1,0,1,tenderly 1.0,1
+2026-12-02,zan,https://api.zan.top/eth-mainnet,1,,895,0,0,0,1,1024,1,0,1,,0
