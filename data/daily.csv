@@ -1910,3 +1910,24 @@ date_utc,endpoint,url,ok,error,latency_ms,lag,logs_range,archive,batch,fee_histo
 2026-12-23,tenderly,https://gateway.tenderly.co/public/mainnet,1,,73,0,1000,1,1,1024,1,0,1,tenderly 1.0,1
 2026-12-23,tenderly-gw,https://mainnet.gateway.tenderly.co,1,,49,0,1000,1,1,1024,1,0,1,tenderly 1.0,1
 2026-12-23,zan,https://api.zan.top/eth-mainnet,1,,1064,0,0,0,1,0,1,0,1,geth 1.17.6,0
+2026-12-24,1rpc,https://1rpc.io/eth,1,,295,1,10,0,1,1024,0,0,1,geth 1.17.11,0
+2026-12-24,ankr,https://rpc.ankr.com/eth,0,Unauthorized: You must authenticate your request with an API key.,,,0,0,0,0,0,0,1,,0
+2026-12-24,blastapi,https://eth-mainnet.public.blastapi.io,1,,31,0,10,1,1,1024,0,0,1,reth 2.12.1,0
+2026-12-24,blockpi,https://ethereum.blockpi.network/v1/rpc/public,0,http 503,,,0,0,0,0,0,0,1,,0
+2026-12-24,blockrazor,https://eth.blockrazor.xyz,1,,26,0,10,0,1,1024,1,1,1,geth 1.17.5,1
+2026-12-24,cloudflare,https://cloudflare-eth.com,1,,137,1,100,1,1,0,0,0,1,cloudflare-ethereum,0
+2026-12-24,drpc,https://eth.drpc.org,1,,20,0,100,1,1,1024,0,1,1,geth 10.0.0,1
+2026-12-24,flashbots,https://rpc.flashbots.net,1,,69,0,1000,1,1,1024,1,0,1,geth 1.17.9,1
+2026-12-24,gatewayfm,https://rpc.eth.gateway.fm,0,http 402,,,0,0,0,0,0,0,0,,0
+2026-12-24,llamarpc,https://eth.llamarpc.com,0,http 525,,,0,0,0,0,0,0,0,,0
+2026-12-24,meowrpc,https://eth.meowrpc.com,0,http 429,,,0,0,0,0,0,0,1,,0
+2026-12-24,merkle,https://eth.merkle.io,0,http 429,,,0,0,0,0,0,0,1,,0
+2026-12-24,mevblocker,https://rpc.mevblocker.io,1,,120,0,0,1,0,1024,1,0,1,mevblocker,1
+2026-12-24,nodies,https://eth-pokt.nodies.app,1,,28,1,50,1,1,1024,1,0,1,reth 2.7.0,0
+2026-12-24,nownodes,https://public-eth.nownodes.io,1,,135,1,10000,0,1,1024,1,1,1,geth 1.17.11,1
+2026-12-24,omniatech,https://endpoints.omniatech.io/v1/eth/mainnet/public,0,http 521,,,0,0,0,0,0,0,0,,0
+2026-12-24,onfinality,https://eth.api.onfinality.io/public,0,http 429,,,0,0,0,0,0,0,1,,0
+2026-12-24,publicnode,https://ethereum-rpc.publicnode.com,1,,23,0,1000,0,1,1024,1,1,1,reth 2.12.1,1
+2026-12-24,tenderly,https://gateway.tenderly.co/public/mainnet,1,,37,0,1000,1,1,1024,1,0,1,tenderly 1.0,1
+2026-12-24,tenderly-gw,https://mainnet.gateway.tenderly.co,1,,39,0,50,1,0,0,1,0,1,tenderly 1.0,1
+2026-12-24,zan,https://api.zan.top/eth-mainnet,1,,1020,0,0,0,1,1024,1,0,1,geth 1.17.6,0
